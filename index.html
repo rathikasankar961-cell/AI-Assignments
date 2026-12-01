@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Attendance Management System</h1>
+
+        <!-- Add Student Section -->
+        <div class="form-section">
+            <h2>Add Student Details</h2>
+
+            <input type="text" id="rollNo"
+                placeholder="Enter Roll Number">
+
+            <input type="text" id="studentName"
+                placeholder="Enter Student Name">
+
+            <input type="text" id="studentClass"
+                placeholder="Enter Class">
+
+            <button onclick="addStudent()">Add Student</button>
+        </div>
+
+        <!-- Attendance Section -->
+        <div class="table-section">
+            <h2>Student Attendance Records</h2>
+
+            <label for="attendanceDate">Attendance Date:</label>
+            <input type="date" id="attendanceDate">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Roll No</th>
+                        <th>Name</th>
+                        <th>Class</th>
+                        <th>Present</th>
+                        <th>Absent</th>
+                        <th>Total Days</th>
+                        <th>Percentage</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable">
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Report Section -->
+        <div class="report-section">
+            <h2>Attendance Report</h2>
+
+            <button onclick="generateReport()">
+                Generate Report
+            </button>
+
+            <div id="report"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
